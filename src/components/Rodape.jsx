@@ -23,7 +23,7 @@ const Rodape = () => {
                  Desenvolvido Por
                </span>
                <a
-                 href="https://calciphertech.vercel.app"
+                 href="https://calciphertech.com.br"
                  target="_blank"
                  rel="noopener noreferrer"
                  className="d-inline-block hover-scale"
