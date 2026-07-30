@@ -10,6 +10,7 @@ function Agendar() {
       nome: 'Ivan Lucena',
       foto: '/images/lucena.png',
       calendlyUrl: 'https://calendly.com/lucenabarbearia013/lucena-barbearia',
+      hidden: true, // Ocultar o profissional temporariamente
     },
     {
       nome: 'Vinicios Superbi',
@@ -55,8 +56,8 @@ function Agendar() {
       </Container>
 
       <Container>
-        <Row>
-          {profissionais.map((profissional, index) => (
+        <Row className="justify-content-center">
+          {profissionais.filter(p => !p.hidden).map((profissional, index) => (
             <Col key={index} xs={12} md={4} className="mb-4 text-center">
               <div onClick={() => {
                 if (profissional.whatsapp) {
