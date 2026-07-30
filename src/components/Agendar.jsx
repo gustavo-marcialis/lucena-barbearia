@@ -10,7 +10,6 @@ function Agendar() {
       nome: 'Ivan Lucena',
       foto: '/images/lucena.png',
       calendlyUrl: 'https://calendly.com/lucenabarbearia013/lucena-barbearia',
-      hidden: true, // Ocultar o profissional temporariamente
     },
     {
       nome: 'Vinicios Superbi',
