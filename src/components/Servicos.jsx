@@ -129,7 +129,7 @@ function Servicos() {
             </tr>
             <tr>
               <td>Corte + Barba</td>
-              <td><span className="price-badge">R$ 80,00</span></td>
+              <td><span className="price-badge">R$ 90,00</span></td>
             </tr>
             <tr>
               <td>Pézinho</td>
