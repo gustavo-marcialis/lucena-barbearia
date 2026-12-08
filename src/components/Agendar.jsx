@@ -21,6 +21,11 @@ function Agendar() {
       foto: '/images/temoteo-novo.jpg',
       whatsapp: '5511945748945',
     },
+    {
+      nome: 'Martins',
+      foto: '/images/martins.png',
+      whatsapp: '5513996840124',
+    },
   ];
 
   // Aguardar o Calendly ser renderizado antes de rolar
