@@ -53,7 +53,8 @@ function Agendar() {
       <Container>
         <Row className="justify-content-center">
           <Col xs={12} md={8} className="text-start">
-             <p><strong>Faça seu agendamento em menos de um minuto; simples e rápido!</strong></p><br />
+             <p><strong>Temos Serviço de Assinatura Mensal! Consulte condições pelo WhatsApp, clicando no botão.</strong></p>
+            <p><strong>Faça seu agendamento em menos de um minuto; simples e rápido!</strong></p><br />
              <p>Clique no profissional desejado para ver a agenda</p><br />
           </Col>
         </Row>
